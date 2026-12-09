@@ -8,7 +8,7 @@
 
 I am an __Electrical Engineering student__ interested in Digital Design, FPGA development, RISC-V systems, and Artificial Intelligence. I enjoy working on projects that combine hardware design with software and machine learning concepts.
 
-My current work focuses on RTL design in SystemVerilog, FPGA-based digital systems, embedded programming in C, and AI/ML projects developed through coursework, personal projects, and my research internship at MEDS Lab.
+My current work focuses on RTL design in SystemVerilog, RISC-V privileged architecture (CSRs, traps, privilege modes) on the MEDS-S1 SoC at MEDS Lab, FPGA-based digital systems, and embedded programming in C and on Cortex-M.
 
 ## Tech Stack
 <div align="center">
@@ -17,7 +17,6 @@ My current work focuses on RTL design in SystemVerilog, FPGA-based digital syste
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-5E60CE?style=for-the-badge)
 ![RTL Design](https://img.shields.io/badge/RTL_Design-455A64?style=for-the-badge)
-![FSM](https://img.shields.io/badge/FSM-607D8B?style=for-the-badge)
 ![RISC--V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white)
 <br>
 
@@ -33,13 +32,14 @@ My current work focuses on RTL design in SystemVerilog, FPGA-based digital syste
 
 ![Verilator](https://img.shields.io/badge/Verilator-1565C0?style=for-the-badge)
 ![GTKWave](https://img.shields.io/badge/GTKWave-424242?style=for-the-badge)
+![Questa](https://img.shields.io/badge/Questa-00796B?style=for-the-badge)
 ![Vivado](https://img.shields.io/badge/Vivado-C62828?style=for-the-badge)
 <br>
 
 ### Development Environment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Spyder IDE](https://img.shields.io/badge/Spyder_IDE-CC0000?style=for-the-badge)
@@ -51,21 +51,20 @@ My current work focuses on RTL design in SystemVerilog, FPGA-based digital syste
 
 | Project | Description | Tech |
 |---|---|---|
+| **[MEDS-S1: CSR, Traps & Privilege](https://github.com/meds-uet/MEDS-S1)** | Generated CSR file, trap unit, and privilege FSM for the open RISC-V SoC at MEDS Lab (in progress). | ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-5E60CE?style=flat-square) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square) |
 | **[Radix-2 Booth Multiplier](https://github.com/AbdurRahman020/MEDS)** | Sequential 8-bit signed Booth multiplier implemented in SystemVerilog using radix-2 Booth recoding. | ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-5E60CE?style=flat-square) |
 | **[RISC-V Single-Cycle CPU](https://github.com/AbdurRahman020/RISCV-SingleCycle)** | Modular RV32I single-cycle processor featuring a datapath, controller, ALU, and register file. | ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-5E60CE?style=flat-square) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square) |
 
 </div>
 
 ## Currently Learning
-- RTL Verification
-- Computer Architecture
-- Embedded Systems
-- Computer Vision
+- RTL Verification (Layered Testbenches)
+- RISC-V Privileged Architecture
+- Embedded Systems (Cortex-M)
 - Artificial Intelligence & Machine Learning
 
 ## GitHub Statistics
 <div align="center">
-<img height="150em" src="https://streak-stats.demolab.com?user=AbdurRahman020&theme=transparent&hide_border=true"/>
 <img height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbdurRahman020&layout=compact&count=10&hide_border=true&theme=transparent&hide_title=true"/>
 </div>
 
@@ -74,11 +73,11 @@ My current work focuses on RTL design in SystemVerilog, FPGA-based digital syste
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdurRahman020&theme=github-dark-dimmed&hide_border=true&bg_color=transparent&area=true"/>
 </div>
 
-
 ## Let's Connect
 <div align="center">
 <a href="mailto:a.rahmanmirza20@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/abdurrahmanmirza/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/AbdurRahman20/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </div>
 
 <!---
